@@ -28,9 +28,3 @@
 - 保存三群真实成员名单、成员展示数据与群配置。
 - 通用代码维护在 [GinWU05/wegroup-members](https://github.com/GinWU05/wegroup-members)，本仓库引用固定版本。
 - 包含真实名单，建议设为私有仓库。
-
-### group-summary — 群聊总结实现
-
-- 保存采集、清洗、总结、日报渲染的代码与流程。
-- 生成的原始记录和日报写入 `group-archive`，与实现代码分开保存。
-- 暂缓创建，后续再建。
