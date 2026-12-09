@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="red10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EA4335"/>
+      <stop offset="100%" stop-color="#B91C1C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#red10)"/>
+  <!-- Subtle inner stamp border -->
+  <rect x="76" y="76" width="872" height="872" rx="120" fill="none" stroke="#FEF3C7" stroke-opacity="0.35" stroke-width="12"/>
+  <!-- Stylized geometric ribbon '3' totem -->
+  <path d="M276 250 H610 C710 250 760 310 760 388 C760 462 706 512 612 512 H410" fill="none" stroke="#FFFBEB" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M410 512 H624 C724 512 778 574 778 656 C778 738 716 798 614 798 H276" fill="none" stroke="#FDE68A" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Chat-bubble / terminal dot accent on left -->
+  <circle cx="268" cy="512" r="46" fill="#FFFBEB"/>
+</svg>
