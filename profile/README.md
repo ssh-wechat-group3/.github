@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ssh-wechat-group3/.github/main/assets/org-avatar.png" alt="ssh 3群" width="128" />
+</p>
+
 # ssh 3群
 
 微信群「ssh 3群」的 GitHub 组织，用于维护群生态，也欢迎群友分享自己的项目。
